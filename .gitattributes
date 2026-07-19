@@ -1,0 +1,5 @@
+# Enfusion script source ships with CRLF; normalize to LF in the repo for browsing/diffing.
+*.c text eol=lf
+*.conf text eol=lf
+*.layout text eol=lf
+tools/*.py text eol=lf
